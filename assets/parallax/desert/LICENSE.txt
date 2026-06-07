@@ -1,0 +1,3 @@
+Source: 2D Desert Platformer Pack
+URL: https://opengameart.org/content/2d-desert-platformer-pack
+License: CC0 (Creative Commons Zero) — public domain, no attribution required

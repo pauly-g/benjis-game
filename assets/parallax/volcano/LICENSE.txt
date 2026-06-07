@@ -1,0 +1,4 @@
+Source: Rocky Desert Landscape (layered, looping) — derived from Quantiset's Mars background
+URL: https://opengameart.org/content/rocky-desert-landscape-layered-looping
+License: CC0 (Creative Commons Zero) — public domain, no attribution required
+Used here as the VOLCANO level backdrop (red rocky landscape fits the fiery theme).
